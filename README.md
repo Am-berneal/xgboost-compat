@@ -56,6 +56,8 @@ name what's unverified as plainly as what's done.
 - [Contributing](#contributing)
 - [Project structure](#project-structure)
 - [Acknowledgements](#acknowledgements)
+- [Related Resources](#related-resources)
+- [Useful Links](#useful-links)
 - [Support this project](#support-this-project)
 - [License](#license)
 
@@ -384,6 +386,45 @@ reasons the project's original scope was narrowed:
 - **`emlearn`**, **`m2cgen`**, **`micromlgen`** (archived), and
   **`sklearn-porter`** - the embedded/C-export tools whose real issues and
   source code this project's scope was derived from, not guessed at
+
+## Related Resources
+
+Prior art and alternatives referenced throughout this README - worth
+reading before deciding whether this project is the right tool for you,
+or just useful reference material on the same problem:
+
+- [XGBoost](https://github.com/dmlc/xgboost) - the library this project
+  patches around, including its
+  [release notes](https://github.com/dmlc/xgboost/releases) documenting
+  the `base_score` changes across versions
+- [treelite](https://github.com/dmlc/treelite) /
+  [tl2cgen](https://github.com/dmlc/tl2cgen) (DMLC) - the serious,
+  general-purpose alternative for compiling tree models to C
+- [maxmind/xgb2code](https://github.com/maxmind/xgb2code) - independently
+  fixed the same `base_score` bug class for general-purpose code
+  generation
+- [emlearn](https://github.com/emlearn/emlearn) - the embedded/
+  microcontroller export library this project's next scope targets
+- [m2cgen](https://github.com/BayesWitnesses/m2cgen) - generates
+  inference code in multiple languages from trained models
+- [micromlgen](https://github.com/eloquentarduino/micromlgen) - archived,
+  but part of the original research this project's scope was drawn from
+- [sklearn-porter](https://github.com/nok/sklearn-porter) - another
+  sklearn-to-C/other-language exporter
+- [tidypredict](https://github.com/tidymodels/tidypredict) -
+  independently documents the float32 split-threshold precision issue
+  referenced in "Known limitations"
+
+## Useful Links
+
+- [DECISIONS.md](DECISIONS.md) - the full reasoning trail: decisions
+  worth reviewing, what's not verified yet
+- [demo.py](demo.py) - end-to-end worked example, runnable as-is
+- [tests/test_base_score.py](tests/test_base_score.py) - the 19 tests
+  backing every claim made in this README
+- [LICENSE](LICENSE) - MIT
+- [Issues](https://github.com/Am-berneal/xgboost-compat/issues) - bug
+  reports, version-compatibility reports, and scope/feature discussion
 
 ## Support this project
 
