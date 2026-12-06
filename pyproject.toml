@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-test = ["pytest", "scikit-learn"]
+dev = ["pytest", "scikit-learn"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

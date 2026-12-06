@@ -135,7 +135,7 @@ competitor to `treelite`/`tl2cgen` or `xgb2code`.
 ## Install
 
 ```
-pip install -e ".[test]"
+pip install -e ".[dev]"
 ```
 
 ## Usage
